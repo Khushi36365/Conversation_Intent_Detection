@@ -2,7 +2,7 @@ from app.utils.validators import validate_conversation
 from app.core.exceptions import ConversationValidationError
 
 from app.services.prompt_builder import build_prompt
-from app.services.groq_service import get_intent_from_llm
+from app.services.openai_service import get_intent_from_llm
 
 from app.utils.json_parser import extract_json
 from app.utils.response_validator import validate_ai_response

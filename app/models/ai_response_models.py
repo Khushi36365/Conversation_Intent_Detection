@@ -1,9 +1,13 @@
 from pydantic import BaseModel, Field
 
 
-class IntentAnalysis(BaseModel):
+class PurchaseIntentAnalysis(BaseModel):
 
-    intent: str = Field(...)
+    purchase_intent: bool
+
+    intent_strength: str
+
+    customer_stage: str
 
     confidence: float = Field(
         ...,
@@ -11,6 +15,4 @@ class IntentAnalysis(BaseModel):
         le=1
     )
 
-    emotion: str = Field(...)
-
-    category: str = Field(...)
+    reasoning: str

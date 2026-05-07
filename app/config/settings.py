@@ -7,11 +7,13 @@ load_dotenv()
 
 class Settings:
 
-    GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+    OPENAI_API_KEY = os.getenv(
+        "OPENAI_API_KEY"
+    )
 
     MODEL_NAME = os.getenv(
         "MODEL_NAME",
-        "llama-3.1-8b-instant"
+        "gpt-4.1-mini"
     )
 
 

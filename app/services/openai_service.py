@@ -1,10 +1,10 @@
-from groq import Groq
+from openai import OpenAI
 
 from app.config.settings import settings
 
 
-client = Groq(
-    api_key=settings.GROQ_API_KEY
+client = OpenAI(
+    api_key=settings.OPENAI_API_KEY
 )
 
 
@@ -19,7 +19,7 @@ def get_intent_from_llm(prompt: str):
                 "role": "system",
                 "content": (
                     "You are an expert AI "
-                    "intent reasoning engine."
+                    "purchase intent detection engine."
                 )
             },
             {
